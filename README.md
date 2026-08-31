@@ -5,23 +5,10 @@
 
 <h1>💻 Houssam Bounar</h1>
 
-<p>
-  <b>pisciner at @ <a href="https://1337.ma" target="_blank">1337 Benguerir</a></b><br/>
-  <b>Part of the <a href="https://42.fr" target="_blank">42 Network</a></b><br/>
-  <i>System programming, cyber security, and DevOps enthusiast.</i>
-</p>
+
 
 <img src="https://media.giphy.com/media/xTiTnqUxyWbsAXq7Ju/giphy.gif" width="500" alt="Matrix code rain"/>
 
----
-
-### 🧩 42 Network Progress
-
-<p align="center">
-  <a href="https://github.com/oakoudad/badge42">
-    <img src="https://badge.mediaplus.ma/greenbinary/hbounar" alt="hbounar's 42 stats" width="420"/>
-  </a>
-</p>
 
 ---
 
@@ -42,7 +29,7 @@
 </p>
 
 
-### 📊 GitHub & 42 Stats
+### 📊 GitHub 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=houssam-bou&show_icons=true&theme=chartreuse-dark" height="150"/>
