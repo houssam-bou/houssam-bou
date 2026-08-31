@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 42 Projects (coming soon...)
+
 
 > I'm currently exploring the basics of C, Shell, and the 42 core curriculum.  
 > Stay tuned for my first projects 👨‍💻  
