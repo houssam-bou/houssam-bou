@@ -14,7 +14,7 @@
 
 
 
-> I'm currently exploring the basics of C, Shell, and the 42 core curriculum.  
+> I'm currently exploring the basics of C, Shell.  
 > Stay tuned for my first projects 👨‍💻  
 
 ### ⚙️ Tech Stack
