@@ -14,7 +14,7 @@
 
 
 
-> I'm currently exploring the basics of C, Shell.  
+> I'm currently exploring the basics of C, Shell, node js.  
 > Stay tuned for my first projects 👨‍💻  
 
 ### ⚙️ Tech Stack
