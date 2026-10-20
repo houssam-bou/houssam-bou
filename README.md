@@ -13,8 +13,7 @@
 I'm Houssam, a Full-Stack Development student at YouCode. I'm passionate about programming, web development, and learning new technologies through hands on projects.
 
 🌱 &nbsp;I'm currently learning **Full-Stack Development, JavaScript, HTML &amp; CSS**  
-👯 &nbsp;I'm looking to collaborate on **Beginner  web development projects**  
-🤔 &nbsp;I'm looking for help with **Improving my programming skills and building web applications**  
+👯 &nbsp;I'm looking to collaborate on **web development projects**  
 💬 &nbsp;Ask me about **Shell Scripting, C, Node Js, JavaScript, HTML, CSS, and Linux**  
 ⚡ &nbsp;Fun fact: **I enjoy exploring Linux, solving coding challenges, and turning ideas into projects.**
 
