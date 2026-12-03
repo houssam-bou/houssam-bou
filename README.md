@@ -48,11 +48,27 @@ I'm Houssam, a Full-Stack Development student at YouCode. I'm passionate about p
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=houssam-bou&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
+
+### 🐍 GitHub Contribution Snake
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=houssam-bou&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/houssam-bou/houssam-bou/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/houssam-bou/houssam-bou/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/houssam-bou/houssam-bou/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
+
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/houssam-bou">houssam-bou</a></i></p>
