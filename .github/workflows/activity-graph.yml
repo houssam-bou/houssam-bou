@@ -1,28 +1,31 @@
 
-name: Update Activity Graph
+name: Generate GitHub Snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate activity graph
-        uses: maurodesouza/github-readme-activity-graph-action@v1
+      - name: Generate snake animation
+        uses: Platane/snk/svg-only@v3
         with:
-          username: houssam-bou
-          options: days=90&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true
-          output_path: dist/activity-graph.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          github_user_name: houssam-bou
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish SVG
+      - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
